@@ -6,7 +6,7 @@ Homepage = "https://github.com/Model-Context-Interface"
 Documentation = "https://usemci.dev/"
 
 [project]
-name = "mcix"
+name = "iflow-mcp_modelcontextinterface-mcix"
 description = "CLI tool designed to manage MCI (Model Context Interface) schemas and dynamically run MCP servers using defined MCI toolsets "
 authors = [
     { name="maestroerror", email="revaz@usemci.dev" },
